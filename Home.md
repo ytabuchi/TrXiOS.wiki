@@ -1,0 +1,11 @@
+Welcome to the TrXiOS wiki!
+
+
+### packages.config
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<packages>
+  <package id="Newtonsoft.Json" version="11.0.1" targetFramework="portable46-net451+win81" />
+</packages>
+```
